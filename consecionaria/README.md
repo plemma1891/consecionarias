@@ -8,15 +8,14 @@ Sistema full stack en PHP 8+ + MySQL/MariaDB, pensado para hosting compartido co
 3. Importe `database/database.sql`.
 
 ## 2. Configurar conexión
-Edite `config/database.php` y coloque las credenciales entregadas por InfinityFree:
+Edite `config/database.php` y coloque las credenciales entregadas por tu hosting o XAMPP:
 - DB_HOST
 - DB_NAME
 - DB_USER
 - DB_PASS
 
-No use `localhost` en producción si InfinityFree le entrega otro host.
 
-## 3. Subir a InfinityFree
+## 3. Subir a HOSTING
 Suba todo el contenido del proyecto dentro de `/htdocs/`. Mantenga la estructura de carpetas.
 
 ## 4. SSL
